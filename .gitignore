@@ -1,0 +1,54 @@
+# Composer
+/vendor/
+composer.lock
+
+# Output - generated files never go to repo
+/output/websites/*
+/output/audio/*
+/output/music/*
+/output/images/*
+/output/documents/*
+!output/**/.gitkeep
+
+# Logs
+/logs/*
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+.env
+.venv
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Docker
+.dockerignore
+Dockerfile
+
+# Temp
+*.tmp
+*.bak
+*.orig
+
+# Readme source
+readme
